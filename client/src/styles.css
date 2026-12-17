@@ -1,0 +1,17 @@
+:root { color-scheme: light dark; font-family: system-ui, sans-serif; line-height: 1.5; }
+body { margin: 0; }
+main { max-width: 52rem; margin: auto; padding: 1.5rem; }
+.login { max-width: 22rem; }
+.login form { display: grid; gap: .6rem; }
+header, .row { display: flex; gap: .6rem; align-items: center; justify-content: space-between; margin: .8rem 0; }
+.row { justify-content: start; }
+input, select, button { font: inherit; padding: .45rem .7rem; }
+.link { background: none; border: 0; text-decoration: underline; cursor: pointer; }
+.error { color: #d33; }
+.key code { display: block; overflow-wrap: anywhere; }
+ul { list-style: none; padding: 0; }
+li { border-top: 1px solid #8886; }
+.issue { display: grid; grid-template-columns: 4rem 1fr; width: 100%; text-align: left; background: none; border: 0; cursor: pointer; overflow-wrap: anywhere; }
+.issue strong { grid-row: span 2; font-size: 1.3rem; color: #c2410c; }
+time { opacity: .7; font-size: .85rem; }
+pre { overflow-x: auto; padding: .8rem; background: #8882; }
